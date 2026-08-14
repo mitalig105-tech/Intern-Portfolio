@@ -1,3 +1,4 @@
 Hello...
 My Name is Mitali Goswami.
 I am Practicing Git with this Assessment.
+I am Gen-AI Intern.
